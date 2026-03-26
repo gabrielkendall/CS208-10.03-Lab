@@ -1,19 +1,22 @@
 document.addEventListener('DOMContentLoaded', domLoaded);
 
+  // when document is loaded
   function domLoaded() {
     const addBtn = document.getElementById('addBtn');
     const input = document.getElementById('taskInput');
 
     addBtn.addEventListener('click', addBtnClick);
 
-    // Add keyup handler
     input.addEventListener('keyup', function(event) {
       if (event.key === 'Enter') {
         addBtnClick();
       }
     });
+
+    taskInput.focus();
   }
 
+  // when input button is pressed or when Enter key is hit
   function addBtnClick() {
   const input = document.getElementById('taskInput');
   const text = input.value.trim();
@@ -26,6 +29,7 @@ document.addEventListener('DOMContentLoaded', domLoaded);
   input.focus();
 }
 
+  // Task is added to ordered list using input from taskInput
   function addTask(newTask) {
     const li = document.createElement('li');
 
@@ -42,6 +46,7 @@ document.addEventListener('DOMContentLoaded', domLoaded);
     taskInput.focus();
   }
 
+  // remove a task when X is hit
   function removeTask(event) {
     const li = event.target.parentNode;
     const ol = li.parentNode;

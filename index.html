@@ -3,20 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style1.css">
+  <link rel="stylesheet" href="style.css">
   <script src="script.js"></script>
   <title>To-Do List</title>
 </head>
 <body>
+  <!-- The entire section is housed in a div -->
   <div class="wrap">
     <h1>To-Do List</h1>
 
+    <!-- Controls are within another div for calling later -->
     <div class="controls">
       <label for="taskInput">New task:</label>
-      <input id="taskInput" type="text" value="Complete JavaScript lab" />
+      <input id="taskInput" type="text"/>
       <button id="addBtn" type="button">Add</button>
     </div>
 
+    <!-- An empty ordered list is instantiated -->
     <ol id="taskList">
     </ol>
   </div>
